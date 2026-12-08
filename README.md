@@ -210,3 +210,7 @@ Actions tab → Deploy → Run workflow → set **sql_file** to
 `migrations/0002-login-attempts.sql` → Run. (Or paste the file into the D1
 Console.) The old "apply schema" checkbox became this input — pass
 `schema.sql` for first-time setup.
+
+## License
+
+Released under the [MIT License](LICENSE).
