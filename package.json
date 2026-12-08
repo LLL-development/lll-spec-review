@@ -1,6 +1,7 @@
 {
   "name": "lll-spec-review",
   "private": true,
+  "license": "MIT",
   "version": "0.2.0",
   "description": "朱入れ (Shuire) — HTML spec review tool on Cloudflare Workers + D1 + R2",
   "scripts": {
